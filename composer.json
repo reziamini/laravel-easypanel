@@ -1,43 +1,44 @@
 {
-    "name": "rezaamini-ir/laravel-easypanel",
+    "name": "mnaji554/laravel-easypanel",
     "license": "MIT",
-    "description": "An admin panel based on livewire",
+    "description": "An admin panel based on Livewire",
     "authors": [
         {
-            "name": "Reza Amini",
-            "email": "rezaaminiroyal@gmail.com"
+            "name": "Mohammed Almzah",
+            "email": "almzah2020@gmail.com"
         }
     ],
     "require": {
-        "php": "^7.3|^8.0",
-        "illuminate/support": "^8.0|^9.0|^10.0",
-        "rezaamini-ir/laravel-easyblade" : "^0.5|^1.0",
-        "laravel/framework": "^8.0|^9.0|^10.0",
-        "livewire/livewire": "^1.0|^2.3",
-        "iya30n/dynamic-acl": "^1.0"
+        "php": "^8.3",
+        "laravel/framework": "^13.23",
+        "mnaji554/laravel-easyblade": "^2.0",
+        "livewire/livewire": "^3.0",
+        "mnaji554/dynamic-acl": "^2.0"
     },
     "require-dev": {
-        "orchestra/testbench": "~3.7|^4.0|^5.0|^6.0"
+        "orchestra/testbench": "^11.x-dev"
     },
     "autoload": {
         "psr-4": {
-            "EasyPanel\\" : "src/"
+            "EasyPanel\\": "src/"
         },
-        "files": ["src/helpers.php"]
+        "files": [
+            "src/helpers.php"
+        ]
     },
     "autoload-dev": {
         "psr-4": {
-            "EasyPanelTest\\" : "tests/"
+            "EasyPanelTest\\": "tests/"
         }
     },
-
     "extra": {
-        "laravel" : {
-            "providers" : [
+        "laravel": {
+            "providers": [
                 "EasyPanel\\EasyPanelServiceProvider"
             ]
         }
     },
-    "minimum-stability": "dev",
+    "minimum-stability": "stable",
+
     "prefer-stable": true
 }
